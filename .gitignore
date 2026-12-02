@@ -1,0 +1,7 @@
+# Notas privadas de la práctica
+notas.txt
+
+# Archivos sensibles y temporales
+.env
+*.log
+node_modules/
