@@ -9,7 +9,10 @@ Con el alias `alwaysdata` de `~/.ssh/config`:
 ```sh
 git clone alwaysdata:repos/web.git
 ```
+Para obtener una copia local del proyecto desde GitHub, ejecuta:
 
+```bash
+git clone git@github.com:gemamarmolejo/web.git
 ## Configurar Git
 
 Pon tu nombre y tu correo en tu copia, con:
